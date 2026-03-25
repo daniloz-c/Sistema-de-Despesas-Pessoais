@@ -1,0 +1,16 @@
+[
+  {
+    "id": "df038b14-a5ba-4218-aad3-0cd60d55c23b",
+    "title": "Supermercado",
+    "amount": 150,
+    "date": "2026-03-10",
+    "createdAt": "2026-03-24T23:14:32.742Z"
+  },
+  {
+    "id": "d041ccdd-60d9-4633-9ed5-f889be3b4bec",
+    "title": "Faculdade",
+    "amount": 200,
+    "date": "2026-03-05",
+    "createdAt": "2026-03-24T23:56:13.650Z"
+  }
+]

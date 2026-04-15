@@ -1,16 +1,29 @@
 [
   {
-    "id": "df038b14-a5ba-4218-aad3-0cd60d55c23b",
-    "title": "Supermercado",
+    "id": "5d82aa57-4aba-4269-b689-0ccf6988cf15",
+    "title": "Mercado",
     "amount": 150,
-    "date": "2026-03-10",
-    "createdAt": "2026-03-24T23:14:32.742Z"
+    "date": "2026-04-14",
+    "description": "Compras do mês",
+    "category": "Alimentação",
+    "createdAt": "2026-04-15T00:17:02.819Z"
   },
   {
-    "id": "d041ccdd-60d9-4633-9ed5-f889be3b4bec",
-    "title": "Faculdade",
-    "amount": 200,
-    "date": "2026-03-05",
-    "createdAt": "2026-03-24T23:56:13.650Z"
+    "id": "188e1012-5eaf-4a20-bf99-b6ff039b9040",
+    "title": "Faculade",
+    "amount": 270,
+    "date": "2026-04-14",
+    "description": "Parcela faculdade",
+    "category": "Estudos",
+    "createdAt": "2026-04-15T00:22:28.108Z"
+  },
+  {
+    "id": "27ff4c65-c95e-42d8-97ad-7c7083f74ee1",
+    "title": "Netflix",
+    "amount": 40,
+    "date": "2026-04-14",
+    "description": "Streaming pra filmes",
+    "category": "Entretenimento",
+    "createdAt": "2026-04-15T00:31:26.864Z"
   }
 ]

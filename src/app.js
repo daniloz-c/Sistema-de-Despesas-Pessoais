@@ -1,7 +1,7 @@
-const express = require('express');
+/* const express = require('express');
 const fs = require('fs');
 const { v4:uuidv4 } = require('uuid');
-const Expense = require('./models/expense');
+const Expense = require('./models/expenseModel');
 
 const app = express(); // inicia o express/cria a aplicação
 app.use(express.json());
@@ -11,7 +11,7 @@ const DATA_PATH = './src/data/expenses.json'; // caminho do arquivo dos dados js
 // funções auxiliares
 function readExpenses() {
     const data = fs.readFileSync(DATA_PATH);
-    return JSON.parse(data); // converte o conteúdo para js
+    return JSON.parse(data); /s/ converte o conteúdo para js
 }
 
 function saveExpenses(expenses) {
@@ -83,4 +83,4 @@ app.put('/expenses/:id', (req, res) => {
 
 app.listen(3000, () => {
     console.log('Servidor rodando na porta 3000');
-});
+}); */

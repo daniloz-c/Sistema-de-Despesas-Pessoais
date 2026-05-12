@@ -207,23 +207,6 @@ curl "http://localhost:3000/expenses?category=Alimentação"
 curl http://localhost:3000/expenses/550e8400-e29b-41d4-a716-446655440000
 ```
 
-## 🏷️ Categorias Sugeridas
-
-- Alimentação
-- Transporte
-- Saúde
-- Lazer
-- Educação
-- Utilidades
-- Moradia
-- Outros
-
-## ⚠️ Códigos de Erro
-
-- `400` - Requisição inválida (validação falhou)
-- `404` - Despesa não encontrada
-- `500` - Erro interno do servidor
-
 ## 📚 Dependências do Projeto
 
 ```json
@@ -234,11 +217,3 @@ curl http://localhost:3000/expenses/550e8400-e29b-41d4-a716-446655440000
   "uuid": "^13.0.0"          // Gerador de IDs
 }
 ```
-
-## 🎓 Autor
-
-Desenvolvido como atividade de Backend - SENAC-SC
-
-## 📄 Licença
-
-Este projeto está aberto para fins educacionais.
